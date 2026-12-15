@@ -3,10 +3,10 @@ import { useScrollReveal } from '../../hooks/useScrollReveal'
 import SectionWrapper from '../ui/SectionWrapper'
 
 const terminalLines = [
-  { label: 'role', value: '"Data Scientist & ML Engineer"' },
+  { label: 'role', value: '"Senior Analytics Engineer"' },
   { label: 'education', value: '"BITS Pilani, EEE"' },
-  { label: 'experience', value: '"Headout, DXC Technology"' },
-  { label: 'focus', value: '["LLMs", "NLP", "Computer Vision"]' },
+  { label: 'experience', value: '"Great Learning, Headout, DXC Technology"' },
+  { label: 'focus', value: '["MLOps", "ML Systems", "LLMs"]' },
   { label: 'status', value: '"Open to opportunities"' },
 ]
 
@@ -58,8 +58,10 @@ export default function About() {
             pipelines across analytics, NLP, and computer vision.
           </p>
           <p className="text-white/70 leading-relaxed text-base">
-            Previously Data Analyst at{' '}
-            <span className="text-accent font-medium">Headout</span>, where I owned the analytics
+            Currently Senior Analytics Engineer at{' '}
+            <span className="text-accent font-medium">Great Learning</span>, and previously Data
+            Analyst at{' '}
+            <span className="text-accent font-medium">Headout</span> where I owned the analytics
             stack and built ML-powered competitor intelligence systems, working directly with
             cofounders to turn raw data into product decisions.
           </p>

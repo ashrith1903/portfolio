@@ -17,11 +17,11 @@ export const skillCategories = [
   },
   {
     category: 'MLOps & Infra',
-    skills: ['Docker', 'FastAPI', 'MLflow', 'Streamlit', 'GCP', 'Keras Tuner'],
+    skills: ['Docker', 'FastAPI', 'MLflow', 'Prefect', 'Evidently', 'Streamlit', 'GCP', 'Keras Tuner'],
   },
   {
     category: 'Databases & Search',
-    skills: ['BigQuery', 'FAISS', 'PostgreSQL'],
+    skills: ['BigQuery', 'DuckDB', 'FAISS', 'PostgreSQL'],
   },
   {
     category: 'Tools & Vision',

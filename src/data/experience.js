@@ -2,6 +2,18 @@ export const experience = [
   {
     id: 1,
     type: 'work',
+    role: 'Senior Analytics Engineer',
+    company: 'Great Learning',
+    period: 'Jun 2026 – Dec 2026',
+    location: 'Bengaluru',
+    bullets: [
+      'Analysed sales leakage across the lead-to-enrollment funnel, pinpointing the stages and handoffs where qualified leads drop off and quantifying the enrollments and potential revenue lost at each leak; findings informed the decision to prioritise marketing outreach by Lead Quality Score — a model scoring leads on device price, location, age, and work experience.',
+      'Built a customer segmentation framework using call transcripts to group prospects into distinct personas, giving sales teams a clear view of who each lead is and what they want. Personalising pitches to each persona increased enrollment rates by 7.2% for leads in the pilot cohort.',
+    ],
+  },
+  {
+    id: 2,
+    type: 'work',
     role: 'Data Analyst',
     company: 'Headout',
     period: 'May 2024 – Nov 2025',
@@ -14,7 +26,7 @@ export const experience = [
     ],
   },
   {
-    id: 2,
+    id: 3,
     type: 'work',
     role: 'Machine Learning Intern',
     company: 'DXC Technology',
@@ -27,7 +39,7 @@ export const experience = [
     ],
   },
   {
-    id: 3,
+    id: 4,
     type: 'work',
     role: 'Summer Intern',
     company: 'Yashoda Hospitals',
@@ -39,7 +51,7 @@ export const experience = [
     ],
   },
   {
-    id: 4,
+    id: 5,
     type: 'education',
     role: 'B.E. (Hons.) Electrical & Electronics Engineering',
     company: 'BITS Pilani, KK Birla Goa Campus',
